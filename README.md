@@ -1,2 +1,3 @@
 # StepCalTracker
-Test app to track steps and calories
+
+This is a starter project for a step and calorie tracker app.
